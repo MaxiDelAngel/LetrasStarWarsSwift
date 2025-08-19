@@ -8,10 +8,12 @@
 import SwiftUI
 
 struct ContentView: View {
+    let titulo: String = String(localized: "title")
+    let subtitulo: String = String(localized: "subtitulo")
     var body: some View {
         VStack {
-            Text("EPISODIO HHH").padding(.bottom, 10).padding(.top, 32).font(.custom("Starjedi",size: 18))
-            Text("LA RENGANATA DE LNS SHTH").padding(.bottom, 10).font(.custom("Starjedi",size: 18))
+            Text(titulo).padding(.bottom, 10).padding(.top, 32).font(.custom("Starjedi",size: 18))
+            Text(subtitulo).padding(.bottom, 10).font(.custom("Starjedi",size: 18))
             Text("""
                  ¡El caos reina en la galaxia!
                  
